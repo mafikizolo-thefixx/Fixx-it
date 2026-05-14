@@ -1,5 +1,15 @@
 # gstack
 
+## Setup
+
+If you don't have gstack installed, run:
+
+```bash
+git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup
+```
+
+## Usage
+
 Use the `/browse` skill from gstack for all web browsing. Never use `mcp__claude-in-chrome__*` tools.
 
 Available gstack skills:
